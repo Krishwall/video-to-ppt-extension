@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 220px; padding: 15px; font-family: Arial, sans-serif; text-align: center; }
+    button { color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; width: 100%; font-size: 14px; margin-bottom: 8px; }
+    .start-btn { background: #28a745; }
+    .start-btn:hover { background: #218838; }
+    .stop-btn { background: #dc3545; }
+    .stop-btn:hover { background: #c82333; }
+    #status { margin-top: 10px; font-size: 12px; color: #555; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h3>Video to PPT</h3>
+  <button id="startBtn" class="start-btn">Start Capturing</button>
+  <button id="stopBtn" class="stop-btn" style="display: none;">Stop & Generate</button>
+  <div id="status">Status: Idle</div>
+  <script src="popup.js"></script>
+</body>
+</html>

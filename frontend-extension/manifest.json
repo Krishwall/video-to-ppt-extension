@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Local Video PPT Capture",
+  "version": "1.0",
+  "description": "Captures video frames locally",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
