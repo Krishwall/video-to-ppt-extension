@@ -1,9 +1,15 @@
 {
   "manifest_version": 3,
-  "name": "Local Video PPT Capture",
-  "version": "1.0",
-  "description": "Captures video frames locally",
-  "permissions": ["activeTab", "scripting"],
+  "name": "Universal Video to PPT Core",
+  "version": "1.2",
+  "permissions": ["activeTab", "scripting", "tabCapture", "storage", "downloads", "offscreen", "tabs"],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "action": {
     "default_popup": "popup.html"
   }
