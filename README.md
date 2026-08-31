@@ -23,7 +23,7 @@ The generated presentation is automatically downloaded as a `.pptx` file.
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Krishwall/video-to-ppt-extension
 cd <repository-directory>
 ```
 
